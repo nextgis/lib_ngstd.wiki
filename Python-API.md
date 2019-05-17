@@ -21,6 +21,20 @@ from qgis.PyQt.QtWidgets import *
 icon = NGAccess.lockIcon(originalIcon, QSize(24, 24), QIcon())
 ```
 
+# Listen update user status events
+
+There are two signals to listen for updates:
+
+1. userInfoUpdated()
+2. supportInfoUpdated()
+
+Example of listening such events:
+
+```python  
+self.connect(NGAccess.instance(), QtCore.SIGNAL('supportInfoUpdated()'),
+            self, QtCore.SLOT('updatePluginIcon()') )
+```
+
 # Protected plugins [not implemented]
 
 To get protected plugin decryptor execute following method:
