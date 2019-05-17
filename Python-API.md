@@ -28,3 +28,5 @@ To get protected plugin decryptor execute following method:
 ```python
 NGAccess.instance().getPluginSign("NextGIS QGIS", "some plugin name")
 ``` 
+
+For unauthorised and unsupported users the method will return empty string.
