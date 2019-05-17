@@ -20,3 +20,11 @@ from qgis.PyQt.QtGui import *
 from qgis.PyQt.QtWidgets import *
 icon = NGAccess.lockIcon(originalIcon, QSize(24, 24), QIcon())
 ```
+
+# Protected plugins [not implemented]
+
+To get protected plugin decryptor execute following method:
+
+```python
+NGAccess.instance().getPluginSign("NextGIS QGIS", "some plugin name")
+``` 
