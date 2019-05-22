@@ -35,12 +35,12 @@ self.connect(NGAccess.instance(), QtCore.SIGNAL('supportInfoUpdated()'),
             self, QtCore.SLOT('updatePluginIcon()') )
 ```
 
-# Protected plugins [not implemented]
+# Protected plugins
 
 To get protected plugin decryptor execute following method:
 
 ```python
-NGAccess.instance().getPluginSign("NextGIS QGIS", "some plugin name")
+NGAccess.instance().getPluginSign("QGIS", "some plugin name")
 ``` 
 
 For unauthorised and unsupported users the method will return empty string.
