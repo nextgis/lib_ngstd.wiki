@@ -40,7 +40,7 @@ self.connect(NGAccess.instance(), QtCore.SIGNAL('supportInfoUpdated()'),
 To get protected plugin decryptor execute following method:
 
 ```python
-NGAccess.instance().getPluginSign("QGIS", "some plugin name")
+NGAccess.instance().getPluginSign("plugin_name", "plugin_version")
 ``` 
 
 For unauthorised and unsupported users the method will return empty string.
