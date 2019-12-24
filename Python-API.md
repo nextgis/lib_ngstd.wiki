@@ -44,3 +44,13 @@ NGAccess.instance().getPluginSign("plugin_name", "plugin_version")
 ``` 
 
 For unauthorised and unsupported users the method will return empty string.
+
+# Get authorization header
+
+To get authorization header execute following code:
+
+```python
+from ngstd._core import *
+NGRequest.getAuthHeader('https://my.nextgis.com/api/v1')
+u'Authorization: Bearer RVU4zNRH4pnTatbn43GAgKAfd8YtqD'
+```
