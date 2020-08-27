@@ -19,6 +19,10 @@ from qgis.PyQt.QtCore import *
 from qgis.PyQt.QtGui import *
 from qgis.PyQt.QtWidgets import *
 icon = NGAccess.lockIcon(originalIcon, QSize(24, 24), QIcon())
+
+# Get user name
+NGAccess.instance().firstName()
+NGAccess.instance().lastName()
 ```
 
 # Listen update user status events
