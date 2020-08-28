@@ -23,6 +23,8 @@ icon = NGAccess.lockIcon(originalIcon, QSize(24, 24), QIcon())
 # Get user name
 NGAccess.instance().firstName()
 NGAccess.instance().lastName()
+NGAccess.instance().userId()
+NGAccess.instance().email()
 ```
 
 # Listen update user status events
