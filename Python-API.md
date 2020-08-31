@@ -25,6 +25,7 @@ NGAccess.instance().firstName()
 NGAccess.instance().lastName()
 NGAccess.instance().userId()
 NGAccess.instance().email()
+NGAccess.instance().endPoint()
 ```
 
 # Listen update user status events
